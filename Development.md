@@ -1,0 +1,8 @@
+# Notes
+
+## How do I calculate a checksum?
+
+```bash
+$ shasum --algorithm 256 CONTRIBUTING.md
+827672d20e63f888a47e05bb6f598b21600f2f0a497cdff05609fc47274c4f4a  CONTRIBUTING.md
+```
